@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #6f42c1; /* Color morado claro */
+            color: white; /* Texto blanco para contraste */
+        }
+        .list-group-item a {
+            color: black; /* Color negro para los enlaces */
+            text-decoration: none; /* Quita el subrayado */
+            font-weight: bold; /* Texto en negrita */
+        }
+        .list-group-item a:hover {
+            color: #6f42c1; /* Color morado al pasar el mouse */
+            text-decoration: none; /* Mantiene sin subrayado al hover */
+        }
+        .list-group-item {
+            background-color: #f8f9fa; /* Fondo claro para los items */
+            border: 1px solid #dee2e6; /* Borde suave */
+            transition: all 0.3s ease; /* Transición suave */
+        }
+        .list-group-item:hover {
+            background-color: #e9ecef; /* Fondo más oscuro al hover */
+            transform: translateY(-2px); /* Efecto de elevación */
+        }
+        .container {
+            margin-top: 50px;
+        }
+        h1 {
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3); /* Sombra al texto */
+            margin-bottom: 30px;
+        }
+    </style>
+    <title>CONTROL DE PRODUCTOS</title>
+</head>
+<body>
+<div class="container mt-5">
+    <h1 class="text-center">CONTROL DE PRODUCTOS</h1>
+    <ul class="list-group">
+        <li class="list-group-item">
+            <a href="productos">VER PRODUCTOS</a> <!-- CORREGIDO: ruta relativa -->
+        </li>
+        <li class="list-group-item">
+            <a href="verCarrito">VER CARRITO DE COMPRAS</a> <!-- CORREGIDO: ruta relativa -->
+        </li>
+        <li class="list-group-item">
+            <a href="login.html">INICIAR SESIÓN</a> <!-- CORREGIDO: ruta relativa -->
+        </li>
+        <li class="list-group-item">
+            <a href="logout">CERRAR SESIÓN</a> <!-- CORREGIDO: ruta relativa -->
+        </li>
+    </ul>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.0.7/dist/umd/popper.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+</html>
